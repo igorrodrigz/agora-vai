@@ -11,7 +11,7 @@ public class Conexao {
 
         Properties config = new Properties();
 
-        try (FileInputStream arquivo = new FileInputStream("config.properties")) {
+        try (FileInputStream arquivo = new FileInputStream("config.prop")) {
 
             config.load(arquivo);
         

@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://xxxxx/xxxxxx
+db.user=yyyyyyy
+db.password=zzzzzzzz
